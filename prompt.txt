@@ -1,0 +1,14 @@
+Bounty: "One Spreadsheet Formula That Saves an Hour"
+Slug: u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684
+
+Write one reusable Google Sheets or Excel formula that gives back an hour of
+manual work. The entry text has four parts: (1) the formula itself, ready to
+copy and paste; (2) a tiny example table with a few input rows and the result
+the formula returns; (3) one line saying when to reach for it; and (4) a short
+error checklist covering traps such as wrong ranges, text sitting where numbers
+belong, and empty cells. Judged pairwise: the formula truly works exactly as
+written first, then how much manual work it saves, then example-table clarity,
+then whether the checklist catches real errors. Character cap: 1000.
+
+Avoid saturated concepts: one-cell QUERY pivots / pivot killers, unpaid
+invoices, one-cell sales reports, and first missing invoice numbers.
